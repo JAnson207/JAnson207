@@ -11,3 +11,8 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/google/google-original.svg" width="18" height="18" align="top" alt="Google" />&nbsp;
   <a href="https://coursera.org/share/59fd52d467598b0708622a907b1b081e"><b>Play It Safe: Manage Security Risks</b></a> · Google (Coursera) · 2026-12-26
 </p>
+
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/google/google-original.svg" width="18" height="18" align="top" alt="Google" />&nbsp;
+  <a href="https://www.coursera.org/account/accomplishments/verify/MRKCYRXNKX0I"><b>Connect and Protect: Networks and Network Security</b></a> · Google (Coursera) · 2026-12-28
+</p>
