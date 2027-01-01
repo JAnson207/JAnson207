@@ -16,3 +16,8 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/google/google-original.svg" width="18" height="18" align="top" alt="Google" />&nbsp;
   <a href="https://www.coursera.org/account/accomplishments/verify/MRKCYRXNKX0I"><b>Connect and Protect: Networks and Network Security</b></a> · Google (Coursera) · 2026-12-28
 </p>
+
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/google/google-original.svg" width="18" height="18" align="top" alt="Google" />&nbsp;
+  <a href="https://coursera.org/share/cf1a219c6b21276300082b38b4d4d57c"><b>Tools of the Trade: Linux and SQL</b></a> · Google (Coursera) · 2027-01-01
+</p>
